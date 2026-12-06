@@ -61,7 +61,7 @@ SESSION_STORE_NATS_URL=nats://localhost:4222 bun run demo
 - Commit messages and PR titles must follow
   [Conventional Commits](https://www.conventionalcommits.org); both are
   enforced in CI.
-- All commits require a DCO sign-off (`git commit -s`).
+- All commits require a DCO sign-off (`git commit -s`), except release commits that the release GitHub App creates.
 
 ## Releases
 
