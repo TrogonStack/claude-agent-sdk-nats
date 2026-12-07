@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.2](https://github.com/TrogonStack/claude-agent-sdk-nats/compare/@trogonstack/claude-agent-sdk-nats@v0.0.1...@trogonstack/claude-agent-sdk-nats@v0.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* Tag releases with the component and version ([#17](https://github.com/TrogonStack/claude-agent-sdk-nats/issues/17)) ([feae064](https://github.com/TrogonStack/claude-agent-sdk-nats/commit/feae06449f6bc660e06a34690479c84f082ff3bc))
+
 ## 0.0.1 (2026-07-30)
 
 
